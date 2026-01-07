@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>יניב צור</title>
+  <link rel="stylesheet" href="./css/Global.css">
+  <link rel="stylesheet" href="./css/Home.css">
+  <link rel="shortcut icon" href="Assets/Images/Global/Logo_Dark.png" type="image/x-icon">
+</head>
+<body dir="rtl">
+  <!--TODO Add a table-->
+  <header>
+
+
+      <button class="nav__hamburger" aria-controls="primary-navigation" aria-expanded="false" aria-label="תפריט">
+        <span class="hamburger__box">
+          <span class="hamburger__inner"></span>
+        </span>
+      </button>
+
+        
+        <nav class="nav" aria-label="Main navigation">
+          <div class="nav__brand">
+            <a href="Home.html" class="nav__logo">
+              <img src="" alt="" id="logo">
+            </a>
+          </div>
+          <ul id="primary-navigation" class="nav__links" data-visible="false">
+            <li><a href="Order.html">הזמן מפגש</a></li>
+            <li><a href="Contact.html">צור קשר</a></li>
+            <li><a href="About.html">אודות</a></li>
+            <li><a href="Home.html">עמוד הבית</a></li>
+            <!-- <li class="nav__theme">
+                    <button id="theme-toggle" aria-pressed="false" aria-label="כיבוי/הדלקת מצב כהה">חלון צבע</button>
+                  </li> -->
+          </ul>
+        </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>היי אני יניב צור מאמן להעצמה ולדיוק אישי.</h1>
+      <h2>אשמח לעזור לך כבר עכשיו עם הצעד הראשון במסע להתפתחות אישית,לכיוון היעד הרצוי שלך.</h2>
+    </section>
+
+    <section class="intro about">
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempore provident hic magnam necessitatibus? Expedita possimus laboriosam, commodi reprehenderit vitae odio voluptas tenetur, distinctio fuga dolores aperiam, consectetur autem eaque illo.</p>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa praesentium nemo obcaecati magni in neque quidem nobis? Nulla dolores autem iure magni laborum. Et culpa neque corrupti ex illum suscipit!</p>
+    </section>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2024 יניב צור. כל הזכויות שמורות.</p>
+  </footer>
+  
+
+  <!-------------------------------->
+  <!-- Log In SighUp -->
+  <!------------------------------>
+  <dialog open="true" id="authDialog">
+    <h1>התחבר</h1>
+    <label for="LogIn_Email">אימייל</label>
+    <input type="email" id="LogIn_Email" name="LogIn_Email">
+    <label for="LogIn_Pass">סיסמא</label>
+    <input type="password" id="LogIn_Pass" name="LogIn_Pass">
+    <p id="passwordMessage"></p>
+  </dialog>
+  <div class="" id="dialogBG"></div>
+  <script src="./js/Style.js"></script>
+  <script src="./js/Auth.js"></script>
+</body>
+</html>

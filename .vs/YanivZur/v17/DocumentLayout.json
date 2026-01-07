@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\School\\WEB\\YanivZur\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4ED3E07-CE14-4ADF-965A-CC0023D22A86}|YanivZur.csproj|F:\\School\\WEB\\YanivZur\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C4ED3E07-CE14-4ADF-965A-CC0023D22A86}|YanivZur.csproj|solutionrelative:home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4ED3E07-CE14-4ADF-965A-CC0023D22A86}|YanivZur.csproj|f:\\school\\web\\yanivzur\\contactpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C4ED3E07-CE14-4ADF-965A-CC0023D22A86}|YanivZur.csproj|solutionrelative:contactpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4ED3E07-CE14-4ADF-965A-CC0023D22A86}|YanivZur.csproj|F:\\School\\WEB\\YanivZur\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C4ED3E07-CE14-4ADF-965A-CC0023D22A86}|YanivZur.csproj|solutionrelative:about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4ED3E07-CE14-4ADF-965A-CC0023D22A86}|YanivZur.csproj|F:\\School\\WEB\\YanivZur\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C4ED3E07-CE14-4ADF-965A-CC0023D22A86}|YanivZur.csproj|solutionrelative:css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 261,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "F:\\School\\WEB\\YanivZur\\Home.aspx",
+              "RelativeDocumentMoniker": "Home.aspx",
+              "ToolTip": "F:\\School\\WEB\\YanivZur\\Home.aspx",
+              "RelativeToolTip": "Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-04T06:23:47.298Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactPage.aspx",
+              "DocumentMoniker": "F:\\School\\WEB\\YanivZur\\ContactPage.aspx",
+              "RelativeDocumentMoniker": "ContactPage.aspx",
+              "ToolTip": "F:\\School\\WEB\\YanivZur\\ContactPage.aspx",
+              "RelativeToolTip": "ContactPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-07T16:53:18.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.css",
+              "DocumentMoniker": "F:\\School\\WEB\\YanivZur\\css\\Home.css",
+              "RelativeDocumentMoniker": "css\\Home.css",
+              "ToolTip": "F:\\School\\WEB\\YanivZur\\css\\Home.css",
+              "RelativeToolTip": "css\\Home.css",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAcwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-06T09:57:38.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "About.aspx",
+              "DocumentMoniker": "F:\\School\\WEB\\YanivZur\\About.aspx",
+              "RelativeDocumentMoniker": "About.aspx",
+              "ToolTip": "F:\\School\\WEB\\YanivZur\\About.aspx",
+              "RelativeToolTip": "About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-06T08:02:59.927Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
